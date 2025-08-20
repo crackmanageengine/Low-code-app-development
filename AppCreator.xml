@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><License>
+   <!--Please do not edit this license file. Editing this file will make the license invalid.-->
+   <Users>
+      <UserInfo ACNTRL="NO" CompanyName="Demo AppCreator" EmailID="crackmanageengine@gmail.com" ExpiryDate="2025-09-30" Key="nJbGSnDTGRbp9NS3GAPDKfRQpy7TSfcTdP3VSySzlp17a7xnlcyXfNSnd9191NTcdp7VQnxfJpf7ybl9nP77y1acJc9pAyT7lAaGyyTpuRX7aQJAncz39QbcfVXXu1RR" LicenseType="Registered" Name="Demo AppCreator">
+         <ID>ID</ID>
+      </UserInfo>
+   </Users>
+   <LicenseeDetails ID="ID">
+      <Product Category="Enterprise" Name="ManageEngine AppCreator" Type="Professional" Version="1.0"/>
+      <Component Name="Plan">
+         <Properties Name="planid" Value="54"/>
+         <Properties Name="name" Value="Enterprise Edition"/>
+         <Properties Name="type" Value="Perpetual"/> <!-- paid , free, trial-->
+         <Properties Name="userType" Value="unlimited"/>
+         <Properties Name="version" Value="v5"/>
+      </Component>
+      <Component Name="ZCLIMITS">
+         <Properties Name="WORKFLOW_STATEMENTS" Value="1000"/>
+         <Properties Name="USERS" Value="10"/>
+         <Properties Name="RECORDS" Value="100000"/>
+         <Properties Name="FILE_STORAGE" Value="1073741824"/>
+         <Properties Name="WEB_COMPONENTS" Value="5"/>
+         <Properties Name="APPS" Value="3"/>
+         <Properties Name="PERMISSIONS" Value="5"/>
+         <Properties Name="EXTERNAL_CALLS" Value="100"/>
+         <Properties Name="ROLES" Value="50"/>
+         <Properties Name="DEVELOPER_API" Value="100"/>
+         <Properties Name="CUSTOMERS" Value="20"/>
+         <Properties Name="SCHEDULES" Value="50"/>
+         <Properties Name="EMAIL_VERIFICATION" Value="5"/>
+         <Properties Name="PORTAL_PERMISSIONS" Value="50"/>
+         <Properties Name="WIDGETS" Value="50"/>
+         <Properties Name="DEVELOPERS" Value="5"/>
+         <Properties Name="CONNECTIONS" Value="10"/>
+         <Properties Name="SUBMITTABLE_USER_BATCH_JOBS" Value="50"/>
+         <Properties Name="CONCURRENT_RUNNABLE_USER_BATCH_JOBS" Value="5"/>
+      </Component>
+   </LicenseeDetails>
+   <LicenseKey>5obOS7hPtAb7rgow7glbAnnwr7tngrrwPnOP05obOS7hPtAb7rgow7glbAttjMbwo01onOjtPgnnOP5orgpOlgegd05otgDdja05onOjoojMrgp7lAtrOp5nOjtAPjfjrge7ljAMg05oglwdghPo0WorgMOtowP001jpA7rgpOlgegd05oglOr001ollAP7lAnrgtxg5onOjoojMrgpVoppA5otngnOpMOP7bgaTWE1TiVi01gDArOto7gljf000001odrOPgr01orgow0001otngMgtAto7aOlfzrOaotjMjlPu53Nj8sRv3Gv48m8LNKvHktRvsKLXK4vHRvpvHk4Nj848Ggsvs8RHRv4NgvmXNT5G8NXLHNXLpvs8RHRv4NgLXNj8ssvFjRp0I1Rj4XvRPHHAsvN8iNgviXNXMdjdj</LicenseKey>
+</License>
